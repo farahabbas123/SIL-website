@@ -223,7 +223,7 @@ nav.primary-nav li.current a::after{width:100%;}
   z-index:0;
 }
 .page-hero-inner{position:relative;z-index:1;max-width:720px;}
-.page-hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-top:14px;color:var(--ivory);}
+.page-hero h1,.page-hero h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-top:14px;color:var(--ivory);}
 .page-hero p{margin-top:18px;color:var(--ivory-dim);font-size:1.05rem;line-height:1.7;max-width:560px;}
 .breadcrumb{
   font-family:'IBM Plex Mono',monospace;
@@ -344,6 +344,8 @@ section{padding:100px clamp(20px,6vw,80px);position:relative;}
 .value-card h3{font-size:1.15rem;font-weight:500;margin-bottom:10px;}
 .value-card p{color:var(--ivory-dim);font-size:0.92rem;line-height:1.6;}
 
+.team-group-head{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);margin:40px 0 18px;}
+.team-group-head:first-of-type{margin-top:4px;}
 .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;margin-top:20px;}
 .team-card{text-align:left;}
 .team-avatar{
